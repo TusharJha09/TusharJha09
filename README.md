@@ -1,48 +1,95 @@
+
 # 👋 Hi, I'm Tushar Kumar Jha
 
-🎓 B.Tech Computer Science graduate | 💻 Aspiring Java Backend Developer
+🎓 B.Tech Computer Science Graduate | 🐍 Aspiring Python Backend Developer
 
-I enjoy turning ideas into practical software applications and building clean, reliable backend systems.
+I enjoy turning ideas into practical software applications and building reliable backend systems. I'm passionate about Python development, database management, REST APIs, and solving real-world problems through code.
 
 ### 🚀 What I Work With
 
-* ☕ **Java** — Core Java, OOP, Collections, Exception Handling, Java 8
-* 🌱 **Backend Development** — Spring Boot, REST APIs, CRUD
-* 🗄️ **Database** — SQL & relational database integration
+* 🐍 **Python** — Core Python, OOP, Data Structures, Exception Handling
+* ⚙️ **Backend Development** — Flask, Django, REST APIs, CRUD Operations
+* 🗄️ **Database** — MySQL, SQL, MongoDB, Database Integration
 * 🌐 **Frontend** — HTML, CSS, JavaScript, React.js, Tailwind CSS
-* 🛠️ **Tools** — Git, GitHub, Maven, Postman, VS Code, IntelliJ IDEA
+* 🛠️ **Tools** — Git, GitHub, Postman, VS Code, PyCharm
 
 ### 💻 What I've Built
 
 🔹 **Feedback Management System**
-A web application for user feedback collection and management with authentication, dynamic forms, backend API integration, and database connectivity.
+
+A web application for collecting and managing user feedback, featuring authentication, dynamic forms, backend API integration, and database connectivity.
 
 🔹 **E-Commerce Web Applications**
-Worked on feature-rich e-commerce platforms with dynamic product catalogs, shopping carts, SEO optimization, and analytics integration.
 
-<!-- Snake Animation -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-</div>
-
+Worked on e-commerce platforms with dynamic product catalogs, shopping cart functionality, responsive interfaces, SEO optimization, and analytics integration.
 
 ### 💼 Experience
 
-I've gained hands-on development experience through internships in both **frontend web development** and **software development**, working with HTML, CSS, JavaScript, Java, SQL, Git/GitHub, debugging, and SDLC practices.
+I've gained hands-on development experience through internships in frontend web development and software development. During these experiences, I worked with web technologies, database integration, debugging, Git/GitHub, and software development lifecycle practices.
 
 ### 🎯 Currently Focused On
 
-Building stronger expertise in **Java backend development**, creating real-world applications, improving problem-solving skills, and writing clean, maintainable code.
+* Strengthening my Core Python and OOP concepts.
+* Learning Python backend development with Flask and Django.
+* Building REST APIs and database-driven applications.
+* Improving problem-solving and Data Structures & Algorithms.
+* Learning clean code practices, debugging, and backend architecture.
 
 ### 📫 Connect With Me
 
 I'm always interested in learning, building, and collaborating on interesting software projects.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/anaconda" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=anaconda" alt="anaconda" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/cplusplus" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/gcp" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=gcp" alt="gcp" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/java" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/jenkins" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=jenkins" alt="jenkins" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postman" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/qt" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=qt" alt="qt" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tailwind" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tailwind" alt="tailwind" width="40" height="40"/> </a></p>
+* **GitHub:** https://github.com/TusharJha09
+* **LinkedIn:** https://www.linkedin.com/in/tushar-jha-116874258
 
+### 🛠️ Languages and Tools
 
+<p align="left">
+  <a href="https://www.python.org/">
+    <img src="https://skillicons.dev/icons?i=python" alt="Python" width="40" height="40"/>
+  </a>
+  <a href="https://www.djangoproject.com/">
+    <img src="https://skillicons.dev/icons?i=django" alt="Django" width="40" height="40"/>
+  </a>
+  <a href="https://flask.palletsprojects.com/">
+    <img src="https://skillicons.dev/icons?i=flask" alt="Flask" width="40" height="40"/>
+  </a>
+  <a href="https://www.mysql.com/">
+    <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="40" height="40"/>
+  </a>
+  <a href="https://www.mongodb.com/">
+    <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" width="40" height="40"/>
+  </a>
+  <a href="https://git-scm.com/">
+    <img src="https://skillicons.dev/icons?i=git" alt="Git" width="40" height="40"/>
+  </a>
+  <a href="https://github.com/">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40"/>
+  </a>
+  <a href="https://www.postman.com/">
+    <img src="https://skillicons.dev/icons?i=postman" alt="Postman" width="40" height="40"/>
+  </a>
+  <a href="https://code.visualstudio.com/">
+    <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="40" height="40"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/html">
+    <img src="https://skillicons.dev/icons?i=html" alt="HTML" width="40" height="40"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/css">
+    <img src="https://skillicons.dev/icons?i=css" alt="CSS" width="40" height="40"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/javascript">
+    <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" width="40" height="40"/>
+  </a>
+  <a href="https://react.dev/">
+    <img src="https://skillicons.dev/icons?i=react" alt="React" width="40" height="40"/>
+  </a>
+</p>
 
+<!-- GitHub Contribution Snake -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</div>
 
 <div align="center">
   <br/>
